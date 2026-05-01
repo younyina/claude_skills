@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "video-use": {
+      "source": "browser-use/video-use",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "1bf63e9dce944dbca4ad857b064a2a029b4eee7c59dd7f08d37e90771dc8ed89"
+    }
+  }
+}
